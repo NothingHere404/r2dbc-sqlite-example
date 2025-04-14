@@ -5,3 +5,4 @@ spring:
 logging:
   level:
     org.springframework.data.r2dbc: DEBUG
+    io.gitee.n__n.r2dbc.sqlite: debug

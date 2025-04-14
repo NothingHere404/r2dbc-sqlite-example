@@ -22,14 +22,21 @@
         <project.build.sourceEncoding>UTF-8</project.build.sourceEncoding>
     </properties>
 
+    <repositories>
+        <repository>
+            <id>jitpack.io</id>
+            <url>https://jitpack.io</url>
+        </repository>
+    </repositories>
+
     <dependencies>
         <dependency>
-            <groupId>io.gitee.n__n</groupId>
+            <groupId>com.gitee.n__n</groupId>
             <artifactId>sqlite-spring-data-r2dbc-support</artifactId>
             <version>1.0.0</version>
         </dependency>
         <dependency>
-            <groupId>io.gitee.n__n</groupId>
+            <groupId>com.gitee.n__n</groupId>
             <artifactId>r2dbc-sqlite</artifactId>
             <version>1.0.0</version>
         </dependency>

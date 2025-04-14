@@ -24,8 +24,8 @@ import java.sql.Timestamp;
 @Table("test")
 public class Test {
     @Id
-    private Integer c2;
     private Integer c1;
+    private Integer c2;
     private Byte c3;
     private Short c4;
     private Integer c5;

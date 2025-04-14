@@ -21,14 +21,7 @@ import reactor.core.publisher.Mono;
 @SpringBootApplication
 public class Program {
     public static void main(String[] args) {
-//        SpringApplication.run(Program.class, args);
-//        System.out.println(SaManager.getConfig());
-        ConnectionFactory connectionFactory = ConnectionFactories.get("r2dbc:sqlite:///:memory:");
-
-        Publisher<? extends Connection> connectionPublisher = connectionFactory.create();
-        Mono.from(connectionPublisher)
-                .flatMapMany(connection -> connection.createStatement("select 1").execute())
-                .doOnNext(System.out::println)
-                .subscribe();
+        SpringApplication.run(Program.class, args);
+        System.out.println(SaManager.getConfig());
     }
 }

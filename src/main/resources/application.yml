@@ -1,0 +1,7 @@
+spring:
+  r2dbc:
+    url: r2dbc:sqlite:///test.db
+
+logging:
+  level:
+    org.springframework.data.r2dbc: DEBUG

@@ -31,14 +31,14 @@
 
     <dependencies>
         <dependency>
-            <groupId>com.gitee.n__n</groupId>
+            <groupId>io.gitee.n__n</groupId>
             <artifactId>sqlite-spring-data-r2dbc-support</artifactId>
-            <version>1.0.0</version>
+            <version>1.0.1</version>
         </dependency>
         <dependency>
-            <groupId>com.gitee.n__n</groupId>
+            <groupId>io.gitee.n__n</groupId>
             <artifactId>r2dbc-sqlite</artifactId>
-            <version>1.0.0</version>
+            <version>1.0.1</version>
         </dependency>
 
         <dependency>

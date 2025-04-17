@@ -1,6 +1,5 @@
 package io.gitee.nn.learnr2dbc;
 
-import cn.dev33.satoken.SaManager;
 import org.springframework.boot.SpringApplication;
 import org.springframework.boot.autoconfigure.SpringBootApplication;
 import org.springframework.data.r2dbc.repository.config.EnableR2dbcRepositories;
@@ -17,6 +16,5 @@ import org.springframework.data.r2dbc.repository.config.EnableR2dbcRepositories;
 public class Program {
     public static void main(String[] args) {
         SpringApplication.run(Program.class, args);
-        System.out.println(SaManager.getConfig());
     }
 }
